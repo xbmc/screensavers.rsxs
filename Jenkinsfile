@@ -1,1 +1,1 @@
-buildPlugin(version: "Piers", archive: 'screensaver.rsxs.*')
+buildPlugin(version: "Q", archive: 'screensaver.rsxs.*')
