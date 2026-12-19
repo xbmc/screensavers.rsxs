@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/screensavers.rsxs/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2021-05-20 11:20+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-13 10:18+0000\n"
+"Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-look-and-feel/screensaver-rsxs-skyrocket/ca_es/>\n"
 "Language: ca_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.6.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "About as psychedelic as screensavers get"
@@ -27,7 +27,7 @@ msgstr "Aquest és probablement el més psicodèlic dels estalvis de pantalla. m
 
 msgctxt "Addon Disclaimer"
 msgid "This is an implementation based on \"rss-glx\" screensaver"
-msgstr ""
+msgstr "Aquesta és una implementació basada en l'estalvi de pantalla «rss-glx»"
 
 # [Consistency] Make terms, settings names, brands and other minutiae, consistent throughout file.
 # [Capitalization] Avoid capitalizing every second word. See http://grammarist.com/capitalization/
@@ -42,60 +42,60 @@ msgstr "General"
 
 msgctxt "#30001"
 msgid "Max rockets"
-msgstr ""
+msgstr "Màxim de coets"
 
 msgctxt "#30002"
 msgid "Smoke"
-msgstr ""
+msgstr "Fum"
 
 msgctxt "#30003"
 msgid "Explosion smoke"
-msgstr ""
+msgstr "Fum de les explosions"
 
 msgctxt "#30004"
 msgid "Wind"
-msgstr ""
+msgstr "Vent"
 
 msgctxt "#30005"
 msgid "Ambient"
-msgstr ""
+msgstr "Llum ambiental"
 
 msgctxt "#30006"
 msgid "Star density"
-msgstr ""
+msgstr "Densitat d'estrelles"
 
 msgctxt "#30007"
 msgid "Flare"
-msgstr ""
+msgstr "Destell"
 
 msgctxt "#30008"
 msgid "Moon"
-msgstr ""
+msgstr "Lluna"
 
 msgctxt "#30009"
 msgid "Moon glow"
-msgstr ""
+msgstr "Resplendor de la lluna"
 
 msgctxt "#30010"
 msgid "Clouds"
-msgstr ""
+msgstr "Núvols"
 
 msgctxt "#30011"
 msgid "Earth"
-msgstr ""
+msgstr "Terra"
 
 msgctxt "#30012"
 msgid "Illumination"
-msgstr ""
+msgstr "Il·luminació"
 
 msgctxt "#30013"
 msgid "Sound"
-msgstr ""
+msgstr "So"
 
 msgctxt "#30014"
 msgid "Enable"
-msgstr ""
+msgstr "Habilita"
 
 msgctxt "#30015"
 msgid "Volume"
-msgstr ""
+msgstr "Volum"
